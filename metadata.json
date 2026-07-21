@@ -1,0 +1,6 @@
+{
+  "name": "AI Tools Directory & Gaming Platform",
+  "description": "A premium SaaS directory featuring over 10,000 AI tools, a complete HTML5 games portal with live play, user dashboards, wallets, referral systems, and a secure admin analytics panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
